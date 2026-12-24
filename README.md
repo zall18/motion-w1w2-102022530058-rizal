@@ -23,4 +23,4 @@ Halaman tersusun dari atas ke bawah dalam 4 bagian utama di dalam `MaterialApp`,
 
 ## Screenshot Hasil Tampilan
 
-![Tampilan Aplikasi Kedai Sela](screenshots/preview.jpeg)
+![Tampilan Aplikasi Kedai Sela](/assets/screenshots/preview.jpeg)
