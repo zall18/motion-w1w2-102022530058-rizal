@@ -23,6 +23,4 @@ Halaman tersusun dari atas ke bawah dalam 4 bagian utama di dalam `MaterialApp`,
 
 ## Screenshot Hasil Tampilan
 
-> Letakkan file screenshot dari emulator atau perangkat fisik di `screenshots/preview.png` (atau sesuaikan nama filenya di bawah ini).
-
-![Tampilan Aplikasi Kedai Sela](screenshots/preview.png)
+![Tampilan Aplikasi Kedai Sela](screenshots/preview.jpeg)
